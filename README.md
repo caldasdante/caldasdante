@@ -12,7 +12,7 @@
 
 ---
 
-### 🚀 Sobre mim
+### ⭐ Sobre mim
 
 - 🎓 Graduando em Matemática Computacional.
 - 💻 Estudando e desenvolvendo projetos em Python, C/C++ e Java.
@@ -44,12 +44,6 @@
 
 ---
 
-### 📊 Estatísticas do GitHub
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&hide_border=true&count_private=true" alt="Estatísticas do GitHub">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&hide_border=true" alt="Linguagens mais usadas">
-</p>
 
----
 
