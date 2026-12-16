@@ -1,4 +1,4 @@
-<h1 align="center">👋 Olá! Eu sou Dante Caldas</h1>
+<h1 align="center">👋 Olá! Eu me chamo Dante </h1>
 
 <h3 align="center">🎓 Estudante de Matemática Computacional &nbsp;|&nbsp; 💻 Tecnologia, Programação e Desenvolvimento</h3>
 
