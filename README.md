@@ -3,7 +3,7 @@
 <h3 align="center">🎓 Estudante de Matemática Computacional &nbsp;|&nbsp; 💻 Tecnologia, Programação e Desenvolvimento</h3>
 
 <p align="center">
-  Sou estudante de computação, com interesse na interseção entre matemática, computação e desenvolvimento de software.
+  Sou estudante de computação interessado em programação, tecnologia e resolução de problemas através da computação.
 </p>
 
 <p align="center">
