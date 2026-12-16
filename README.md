@@ -44,6 +44,16 @@
 
 ---
 
+---
+
+### 📬 Bora trocar uma ideia?
+
+Estou sempre aberto a conversar, compartilhar conhecimentos e conhecer novas pessoas da área!
+
+- 💻 **GitHub:** [@caldasdante](https://github.com/caldasdante)
+- 📧 **E-mail:** dantednz75@gmail.com
+
+**Bora trocar uma ideia? 🚀**
 
 
 
