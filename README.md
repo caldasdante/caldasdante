@@ -44,6 +44,19 @@
 
 ---
 
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=caldasdante&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
+
+</div>
+
+<div align="center">
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=caldasdante&layout=compact&theme=tokyonight)
+
+</div>
 ---
 
 ### 📬 Bora trocar uma ideia?
