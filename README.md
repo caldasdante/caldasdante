@@ -1,6 +1,6 @@
-<h1 align="center">👋 Olá! Eu me chamo Dante </h1>
+<h1 align="center"> Olá! Eu me chamo Dante </h1>
 
-<h3 align="center">🎓 Estudante de Matemática Computacional &nbsp;|&nbsp; 💻 Tecnologia, Programação e Desenvolvimento</h3>
+<h3 align="center"> Estudante de Matemática Computacional &nbsp;|&nbsp;  Tecnologia, Programação e Desenvolvimento</h3>
 
 <p align="center">
   Sou estudante de computação interessado em programação, tecnologia e resolução de problemas através da computação.
