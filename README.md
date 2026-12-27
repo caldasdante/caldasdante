@@ -2,11 +2,10 @@
 
 <h3 align="center"> Estudante de Matemática Computacional &nbsp;|&nbsp;  Tecnologia, Programação e Desenvolvimento</h3>
 
-<p align="center">
+<p>
   Sou estudante de computação interessado em programação, tecnologia e resolução de problemas através da computação.
 </p>
-
-<p align="center">
+<p>
   Tenho buscado aprimorar meus conhecimentos em programação, explorar diferentes tecnologias e desenvolver projetos que transformem conceitos teóricos em soluções práticas.
 </p>
 
