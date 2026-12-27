@@ -14,11 +14,11 @@
 
 ### ⭐ Sobre mim
 
-- 🎓 Graduando em Matemática Computacional.
-- 💻 Estudando e desenvolvendo projetos em Python, C/C++ e Java.
-- 🗄️ Explorando conceitos de bancos de dados e SQL.
-- 🧠 Interessado em algoritmos, estruturas de dados, matemática aplicada e resolução de problemas.
-- 📚 Sempre em busca de novos conhecimentos e desafios.
+-  Graduando em Matemática Computacional.
+-  Estudando e desenvolvendo projetos em Python, C/C++ e Java.
+-  Explorando conceitos de bancos de dados e SQL.
+-  Interessado em algoritmos, estruturas de dados, matemática aplicada e resolução de problemas.
+-  Sempre em busca de novos conhecimentos e desafios.
 
 ---
 
