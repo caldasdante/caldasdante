@@ -53,7 +53,7 @@ Estou sempre aberto a conversar, compartilhar conhecimentos e conhecer novas pes
 - 💻 **GitHub:** [@caldasdante](https://github.com/caldasdante)
 - 📧 **E-mail:** dantednz75@gmail.com
 
-<p align="center">
+<p>
   <img src="banner.svg" alt="O código enche você de DETERMINAÇÃO" width="70%">
 </p>
 
