@@ -4,8 +4,6 @@
 
 <p>
   Sou estudante de computação interessado em programação, tecnologia e resolução de problemas através da computação.
-</p>
-<p>
   Tenho buscado aprimorar meus conhecimentos em programação, explorar diferentes tecnologias e desenvolver projetos que transformem conceitos teóricos em soluções práticas.
 </p>
 
@@ -56,7 +54,7 @@ Estou sempre aberto a conversar, compartilhar conhecimentos e conhecer novas pes
 - 📧 **E-mail:** dantednz75@gmail.com
 
 <p align="center">
-  <img src="/banner.svg" alt="O código enche você de DETERMINAÇÃO" width="100%">
+  <img src="assets/banner.svg" alt="O código enche você de DETERMINAÇÃO" width="70%">
 </p>
 
 
