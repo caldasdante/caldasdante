@@ -9,7 +9,7 @@
 
 ---
 
-### ⭐ Sobre mim
+### Sobre mim
 
 -  Graduando em Matemática Computacional.
 -  Estudando e desenvolvendo projetos em Python, C/C++ e Java.
@@ -19,7 +19,7 @@
 
 ---
 
-### 🛠️ Tecnologias e ferramentas
+### Tecnologias e ferramentas
 
 **Linguagens e Tecnologias**
 
