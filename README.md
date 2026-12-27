@@ -38,7 +38,6 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   
 </p>
-</p>
 
 **Ferramentas**
 
@@ -53,12 +52,12 @@
 
 ## 📊 Estatísticas do GitHub
 
-<div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=caldasdante&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
+<div>
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=caldasdante&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=caldasdante&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=caldasdante&layout=compact&theme=tokyonight&hide=jupyter%20notebook&langs_count=8)
 
 </div>
 
