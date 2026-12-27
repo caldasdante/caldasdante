@@ -54,7 +54,7 @@ Estou sempre aberto a conversar, compartilhar conhecimentos e conhecer novas pes
 - 📧 **E-mail:** dantednz75@gmail.com
 
 <p align="center">
-  <img src="assets/banner.svg" alt="O código enche você de DETERMINAÇÃO" width="70%">
+  <img src="banner.svg" alt="O código enche você de DETERMINAÇÃO" width="70%">
 </p>
 
 
