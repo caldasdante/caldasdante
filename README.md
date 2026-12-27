@@ -48,19 +48,6 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
 </p>
 
----
-
-## 📊 Estatísticas do GitHub
-
-
-<div>
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=caldasdante&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=caldasdante&layout=compact&theme=tokyonight&hide=jupyter%20notebook&langs_count=8)
-
-</div>
-
 
 ### 📬 Bora trocar uma ideia?
 
